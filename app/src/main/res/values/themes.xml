@@ -1,0 +1,13 @@
+    <resources>
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Ad2Netflix" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">#C1050A</item>
+        <item name="colorPrimaryDark">#920408</item>
+        <item name="android:windowBackground">#FF393939</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="colorAccent">#920408</item>
+    </style>
+
+    <style name="Theme.Ad2Netflix" parent="Base.Theme.Ad2Netflix" />
+</resources>
